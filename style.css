@@ -1,0 +1,204 @@
+:root
+ {
+    --primary-burgundy:#7b1e3a;
+    --primary-burgundy-hover:#5e162c;
+    --secondary-gold:#e0a526;
+    --bg-cream:#fdf6ec;
+}
+html
+{
+    scroll-padding-top:76px;scroll-behavior:smooth
+}
+body
+{
+    background-color:var(--bg-cream);
+    font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+    padding-top:70px
+}
+.navbar-burgundy
+{
+    background-color:var(--primary-burgundy)!important
+}
+.navbar-burgundy 
+.nav-link.active
+.navbar-burgundy 
+.nav-link:hover
+{
+    color:var(--secondary-gold)
+}
+.text-burgundy
+{
+    color:var(--primary-burgundy)!important
+}
+.text-gold
+{
+    color:var(--secondary-gold)!important
+}
+.btn-gold
+{
+    background-color:var(--secondary-gold);
+    color:#1a1a1a;border:0
+}
+.btn-gold:hover
+{
+    background-color:#c9921e;
+    color:#1a1a1a
+}
+.btn-burgundy
+{
+    background-color:var(--primary-burgundy);
+    color:white;
+    border:0
+}
+.btn-burgundy:hover,
+.btn-burgundy:focus,
+.btn-burgundy:active
+{
+    background-color:var(--primary-burgundy-hover)!important;
+    color:var(--secondary-gold)!important
+}
+.btn-outline-burgundy
+{
+    border:1px solid var(--primary-burgundy);
+    color:var(--primary-burgundy)
+}
+.btn-outline-burgundy:hover,
+.btn-outline-burgundy:focus
+{
+    background:var(--primary-burgundy);
+    border-color:var(--primary-burgundy);
+    color:#fff
+}
+:focus-visible
+{
+    outline:3px solid #e0a526;
+    outline-offset:3px
+}
+.hero-img
+{
+    height:500px;
+    object-fit:cover;
+    filter:brightness(.5)
+}
+.carousel-caption
+{
+    background:rgba(0,0,0,.32);
+    border-radius:12px;
+    padding:1rem;
+    bottom:2rem
+}
+.carousel-caption p
+{
+    color:#fff;
+    text-shadow:0 2px 6px #000
+}
+.dish-img
+{
+    height:220px;object-fit:cover
+}
+.badge-check
+{
+    background-color:var(--primary-burgundy);
+    color:var(--secondary-gold);
+    width:24px;
+    height:24px;
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    padding:0
+}
+.section-booking
+{
+    background-color:#f6ead8
+}
+.card
+{
+    transition:transform .25s,
+    box-shadow .25s
+}
+.card:hover
+{
+    transform:translateY(-5px);
+    box-shadow:0 
+    .5rem 1.2rem
+     rgba(0,0,0,.15)!important
+}
+.modal 
+.form-control:focus
+.modal 
+.form-select:focus
+{
+    border-color:var(--primary-burgundy);
+    box-shadow:0 0 0 .2rem
+     rgba(123,30,58,.16)
+}
+@media
+(max-width:576px)
+{
+    body
+    {
+        padding-top:62px
+    }
+    .hero-img
+    {
+        height:350px
+    }
+    .carousel-caption
+    {
+        bottom:1rem;
+        padding:.65rem
+    }
+    .carousel-caption h1,
+    .carousel-caption h2
+    {
+        font-size:1.25rem
+    }
+    .carousel-caption p
+    {
+        font-size:.86rem
+    }
+    .dish-img
+    {
+        height:200px
+    }
+}
+@media
+(prefers-reduced-motion:reduce)
+{
+    html
+    {
+        scroll-behavior:auto
+    }
+    .card
+    {
+        transition:none
+    }
+    .card:hover
+    {
+        transform:none
+    }
+}
+
+.navbar-nav.me-auto
+{
+    margin-right:0!important;
+    margin-left:auto!important
+}
+.modal-header 
+.btn-close
+{
+    margin-left:0;
+    margin-right:auto
+}
+.modal-footer
+{
+    justify-content:flex-start
+}
+@media
+(min-width:992px)
+{
+    .navbar-nav.me-auto
+    {
+        padding-right:0
+    }
+}

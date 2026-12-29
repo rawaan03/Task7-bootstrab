@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html 
+lang="ar" dir="rtl">
+    <head>
+        <meta
+         charset="UTF-8">
+        <meta 
+        name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مطعم بيت الزيتون - أصالة المذاق الفلسطيني</title>
+<link href="css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body
+ data-bs-spy="scroll" data-bs-target="#mainNavbar"  tabindex="0">
+<nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top navbar-burgundy shadow-sm" aria-label="القائمة الرئيسية">
+    <div class="container">
+<a class="navbar-brand fw-bold text-gold fs-4" href="#heroCarousel">مطعم بيت الزيتون</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="تبديل التنقل">
+    <span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+<li class="nav-item">
+    <a class="nav-link active" href="#heroCarousel">الرئيسية</a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="#menu">قائمة الطعام</a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="#about">من نحن</a>
+</li>
+<li class="nav-item">
+    <a class="nav-link" href="#footer">تواصل معنا</a>
+</li>
+</ul>
+<button type="button" class="btn btn-gold btn-sm fw-bold" data-bs-toggle="modal" data-bs-target="#bookingModal">احجز طاولتك</button>
+</div>
+</div>
+</nav>
+<main>
+<div id="heroCarousel" class="carousel slide" data-bs-ride="carousel" aria-label="أبرز أطباق المطعم">
+<div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="الشريحة 1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="الشريحة 2"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="الشريحة 3"></button>
+</div>
+<div class="carousel-inner">
+<div class="carousel-item active">
+    <img src="images/slide1.jpg" class="d-block w-100 hero-img" alt="منسف جميد على خبز الشراك">
+    <div class="carousel-caption d-block">
+        <h1 class="display-5 fw-bold text-gold">نكهة التراث الفلسطيني الأصيل</h1>
+        <p class="lead">أشهى الأطباق البيتية المحضرة بزيت الزيتون البكر والمكونات الطازجة</p>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="images/slide2.jpg" class="d-block w-100 hero-img" alt="حبات زيتون على الشجرة">
+    <div class="carousel-caption d-block">
+        <h2 class="display-5 fw-bold text-gold">من أشجارنا إلى مائدتكم</h2>
+        <p class="lead">زيت الزيتون الفلسطيني البكر هو سر نكهة كل طبق نقدمه</p>
+    </div>
+</div>
+<div class="carousel-item">
+    <img src="images/slide3.jpg" class="d-block w-100 hero-img" alt="كنافة نابلسية بالفستق">
+    <div class="carousel-caption d-block">
+        <h2 class="display-5 fw-bold text-gold">ختامها مسك وكنافة</h2>
+        <p class="lead">تذوقوا الكنافة النابلسية الساخنة المحضرة يوميا بأجود أنواع الجبن</p>
+    </div>
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+<span class="visually-hidden">السابق</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">التالي</span>
+</button>
+</div>
+<section id="menu" class="py-5">
+    <div class="container">
+        <div class="text-center mb-5">
+        <h2 class="fw-bold text-burgundy">قائمة الطعام</h2>
+        <p class="text-muted">اكتشف أشهى ما يقدمه مطبخنا من وصفات تراثية</p>
+    </div>
+    <div class="row g-4">
+<div class="col-lg-4 col-md-6 col-12">
+    <article class="card h-100 shadow-sm border-0">
+        <img src="images/musakhan.jpg" class="card-img-top dish-img" alt="مسخن الدجاج" loading="lazy">
+        <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold text-burgundy">مسخن الدجاج</h3>
+            <p class="card-text text-muted flex-grow-1">دجاج مشوي على خبز طابون مع البصل المكرمل والسماق البلدي وزيت الزيتون</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold fs-5 text-burgundy">38 ₪</span>
+                <button type="button" class="btn btn-outline-burgundy btn-sm" data-bs-toggle="modal" data-bs-target="#bookingModal" aria-label="استفسر عن مسخن الدجاج واحجز طاولة">اطلب الان</button>
+            </div>
+        </div>
+    </article>
+</div>
+<div class="col-lg-4 col-md-6 col-12">
+    <article class="card h-100 shadow-sm border-0">
+        <img src="images/maqluba.jpg" class="card-img-top dish-img" alt="مقلوبة اللحم" loading="lazy">
+        <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold text-burgundy">مقلوبة اللحم</h3>
+            <p class="card-text text-muted flex-grow-1">أرز متبل بالبهارات الشرقية مع الباذنجان والقرنبيط واللحم الطري، تقلب أمامك على الطاولة</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold fs-5 text-burgundy">45 ₪</span>
+                <button type="button" class="btn btn-outline-burgundy btn-sm" data-bs-toggle="modal" data-bs-target="#bookingModal" aria-label="استفسر عن مقلوبة اللحم واحجز طاولة">اطلب الان</button>
+            </div>
+        </div>
+    </article>
+</div>
+<div class="col-lg-4 col-md-6 col-12">
+    <article class="card h-100 shadow-sm border-0">
+        <img src="images/fatteh.jpg" class="card-img-top dish-img" alt="فتة الحمص" loading="lazy">
+        <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold text-burgundy">فتة الحمص</h3>
+            <p class="card-text text-muted flex-grow-1">خبز مقرمش مغطى بالحمص الدافئ وصلصة اللبن والطحينة والصنوبر المحمص وزيت الزيتون</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold fs-5 text-burgundy">25 ₪</span>
+                <button type="button" class="btn btn-outline-burgundy btn-sm" data-bs-toggle="modal" data-bs-target="#bookingModal" aria-label="استفسر عن فتة الحمص واحجز طاولة">اطلب الان</button>
+            </div>
+        </div>
+    </article>
+</div>
+<div class="col-lg-4 col-md-6 col-12">
+    <article class="card h-100 shadow-sm border-0">
+        <img src="images/fattoush.jpg" class="card-img-top dish-img" alt="سلطة فتوش" loading="lazy">
+        <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold text-burgundy">سلطة فتوش</h3>
+            <p class="card-text text-muted flex-grow-1">تشكيلة خضار طازجة مقطعة مع السماق والنعناع وخبز الطابون المحمص ودبس الرمان</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold fs-5 text-burgundy">18 ₪</span>
+                <button type="button" class="btn btn-outline-burgundy btn-sm" data-bs-toggle="modal" data-bs-target="#bookingModal" aria-label="استفسر عن سلطة فتوش واحجز طاولة">اطلب الان</button>
+            </div>
+        </div>
+    </article>
+</div>
+<div class="col-lg-4 col-md-6 col-12">
+    <article class="card h-100 shadow-sm border-0">
+        <img src="images/mansaf.jpg" class="card-img-top dish-img" alt="منسف الجميد" loading="lazy">
+        <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold text-burgundy">منسف الجميد</h3>
+            <p class="card-text text-muted flex-grow-1">لحم بلدي مطهو بلبن الجميد الكركي الأصيل مع الأرز المزين بالصنوبر واللوز المحمص</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold fs-5 text-burgundy">50 ₪</span>
+                <button type="button" class="btn btn-outline-burgundy btn-sm" data-bs-toggle="modal" data-bs-target="#bookingModal" aria-label="استفسر عن منسف الجميد واحجز طاولة">اطلب الان</button>
+            </div>
+        </div>
+    </article>
+</div>
+<div class="col-lg-4 col-md-6 col-12">
+    <article class="card h-100 shadow-sm border-0">
+        <img src="images/kunafa.jpg" class="card-img-top dish-img" alt="كنافة نابلسية" loading="lazy">
+        <div class="card-body d-flex flex-column">
+            <h3 class="h5 card-title fw-bold text-burgundy">كنافة نابلسية</h3>
+            <p class="card-text text-muted flex-grow-1">كنافة ساخنة محشوة بالجبنة النابلسية الناعمة ومسقية بالقطر ومزينة بالفستق الحلبي</p>
+            <div class="d-flex justify-content-between align-items-center mt-3">
+                <span class="fw-bold fs-5 text-burgundy">20 ₪</span>
+                <button type="button" class="btn btn-outline-burgundy btn-sm" data-bs-toggle="modal" data-bs-target="#bookingModal" aria-label="استفسر عن كنافة نابلسية واحجز طاولة">اطلب الآن</button>
+            </div>
+        </div>
+    </article>
+</div>
+</div>
+</div>
+</section>
+<section id="about" class="py-5 bg-white">
+    <div class="container">
+        <div class="row align-items-center g-4">
+        <div class="col-md-6">
+            <img src="images/about.jpg" class="img-fluid rounded shadow" alt="أجواء عائلية في مطعم بيت الزيتون" loading="lazy"></div>
+            <div class="col-md-6">
+                <h2 class="fw-bold text-burgundy mb-3">قصتنا</h2>
+                <p class="text-muted">تأسس مطعم 
+                    <strong>بيت الزيتون</strong>
+                     عام 2015 في قلب مدينة غزة كحلم عائلي يهدف إلى إحياء وصفات الجدات الأصيلة وتقديمها بروح عصرية دافئة. نؤمن بأن سر الطعم الحقيقي يكمن في البساطة وجودة المكونات، لذا نختار يوميا أجود المحاصيل من المزارع المحلية وزيت الزيتون الفلسطيني البكر.</p>
+                <ul class="list-unstyled mt-4">
+<li class="mb-2">
+    <span class="badge badge-check rounded-circle me-2" aria-hidden="true">✓</span>
+     مكونات محلية طازجة وزيت زيتون بكر</li>
+    <li class="mb-2">
+        <span class="badge badge-check rounded-circle me-2" aria-hidden="true">✓</span>
+         وصفات تراثية أصيلة بأيدي أمهر الطهاة</li>
+         <li class="mb-2">
+            <span class="badge badge-check rounded-circle me-2" aria-hidden="true">✓</span>
+             أجواء عائلية دافئة ومريحة</li>
+             <li class="mb-2">
+                <span class="badge badge-check rounded-circle me-2" aria-hidden="true">✓</span>
+                 تتوفر قاعات خاصة للمناسبات والعائلات</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="py-5 section-booking text-center">
+    <div class="container">
+        <h2 class="fw-bold text-burgundy mb-2">احجز طاولتك</h2>
+        <p class="text-muted mb-4">احجز طاولتك الان لتجربة طعام فلسطينية لا تنسى مع العائلة والأصدقاء</p>
+        <button type="button" class="btn btn-burgundy btn-lg px-5" data-bs-toggle="modal" data-bs-target="#bookingModal">احجز طاولة</button>
+    </div>
+</section>
+</main>
+<div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h2 class="h5 modal-title fw-bold text-burgundy" id="bookingModalLabel">حجز طاولة في بيت الزيتون</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="اغلاق"></button>
+        </div>
+        <div class="modal-body">
+<div id="bookingSuccess" class="alert alert-info d-none" role="status" aria-live="polite">تم التحقق من البيانات بنجاح. هذا نموذج تجريبي ولم يُرسل طلب الحجز إلى المطعم.</div>
+<form id="bookingForm" novalidate>
+    <div class="mb-3">
+    <label for="guestName" class="form-label">الاسم الكامل</label>
+    <input type="text" class="form-control" id="guestName" name="guestName" minlength="3" autocomplete="name" required>
+    <div class="invalid-feedback">الرجاء ادخال الاسم الكامل (3 أحرف على الأقل).
+    </div>
+</div>
+<div class="mb-3">
+    <label for="guestPhone" class="form-label">رقم الهاتف</label>
+    <input type="tel" class="form-control" id="guestPhone" name="guestPhone" dir="ltr" pattern="[+0-9\s-]{7,20}" placeholder="+970 59 123 4567" autocomplete="tel" required>
+    <div class="invalid-feedback">الرجاء ادخال رقم هاتف صحيح.
+    </div>
+</div>
+<div class="row g-2 mb-3">
+    <div class="col-6">
+        <label for="bookingDate" class="form-label">التاريخ</label>
+        <input type="date" class="form-control" id="bookingDate" name="bookingDate" required>
+        <div class="invalid-feedback">اختر تاريخ اليوم أو تاريخ لاحق.
+        </div>
+    </div>
+    <div class="col-6">
+        <label for="bookingTime" class="form-label">الوقت</label>
+        <input type="time" class="form-control" id="bookingTime" name="bookingTime" required>
+        <div class="invalid-feedback">اختر الوقت.
+        </div>
+    </div>
+</div>
+<div class="mb-3">
+    <label for="guestsCount" class="form-label">عدد الأشخاص</label>
+    <select class="form-select" id="guestsCount" name="guestsCount" required>
+        <option value="2">شخصان</option>
+        <option value="4">4 أشخاص</option>
+        <option value="6">6 أشخاص</option>
+        <option value="8+">عائلة كبيرة (8+ أشخاص)</option>
+    </select>
+</div>
+<div class="mb-3">
+    <label for="notes" class="form-label">ملاحظات اضافية</label>
+    <textarea class="form-control" id="notes" name="notes" rows="2"></textarea>
+</div>
+</form>
+</div>
+<div class="modal-footer">
+    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">الغاء</button>
+    <button type="submit" form="bookingForm" class="btn btn-burgundy">تأكيد الحجز التجريبي</button>
+</div>
+</div>
+</div>
+</div>
+<footer id="footer" class="bg-dark text-white pt-5 pb-3">
+    <div class="container">
+        <div class="row g-4">
+        <div class="col-12 col-md-4">
+            <h2 class="h5 text-gold fw-bold mb-3">موقعنا</h2>
+            <p class="mb-1">شارع عمر المختار، الرمال</p>
+            <p class="mb-1">مدينة غزة، فلسطين</p>
+            <p class="mb-1">الهاتف: 
+                <span dir="ltr">+970 597247874</span>
+            </p>
+            <p>البريد الالكتروني: <span dir="ltr">zaytoon@beitalzaytoon.ps</span>
+            </p>
+        </div>
+        <div class="col-12 col-md-4">
+            <h2 class="h5 text-gold fw-bold mb-3">ساعات العمل</h2>
+            <p class="mb-1">السبت - الخميس: 11:00 صباحا - 11:00 مساءا</p>
+            <p>الجمعة: 1:00 ظهرا - 12:00 منتصف الليل</p>
+        </div>
+        <div class="col-12 col-md-4">
+            <h2 class="h5 text-gold fw-bold mb-3">تابعنا</h2>
+            <p>ابق على تواصل معنا لتصلك اخر الأخبار والعروض الخاصة.</p>
+            <div class="d-flex gap-2 flex-wrap">
+                <span class="badge text-bg-secondary">فيسبوك (الرابط غير متوفر)</span>
+                <span class="badge text-bg-secondary">انستجرام (الرابط غير متوفر)</span>
+                <span class="badge text-bg-secondary">تويتر (الرابط غير متوفر)</span>
+            </div>
+        </div>
+    </div>
+    <hr class="border-secondary my-4">
+    <div class="text-center text-secondary small">&copy; 2026 مطعم بيت الزيتون. جميع الحقوق محفوظة. | جامعة الأقصى - تصميم وادارة مواقع الانترنت 1</div>
+</div>
+</footer>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
